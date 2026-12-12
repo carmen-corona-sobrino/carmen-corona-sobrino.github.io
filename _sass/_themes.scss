@@ -1,8 +1,17 @@
 :root {
+  --global-theme-color: #067D7F;
   --global-bg-color: #EFE7DA;
 }
 
 html,
 body {
   background-color: #EFE7DA !important;
+}
+
+h1 strong {
+  font-weight: normal;
+}
+
+.badge {
+  color: #F2ECEB !important;
 }
