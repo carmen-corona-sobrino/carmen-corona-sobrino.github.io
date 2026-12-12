@@ -26,6 +26,10 @@ latest_posts:
   limit: 3
 ---
 
+<style>
+.profile { max-width: 200px !important; }
+</style>
+
 Hi! I'm Carmen, a sociologist of science. I study how research is evaluated and how evaluation shapes the way scientific knowledge is produced. I also look at how scientific and academic careers develop, with a particular interest in gender inequalities. More recently, I have started to study how scientific knowledge is built through citizen science in biomedical research. I work mainly with qualitative methods, combined with bibliometric data, surveys and participatory approaches.
 
 I earned my [PhD](https://roderic.uv.es/handle/10550/77921) in Social Sciences at the University of Valencia in 2021, with a thesis on how the institutionalisation of the evaluation system has affected research practices and, in particular, the production of scientific knowledge. To explore it, I studied the working modes and epistemic practices of three disciplines (History, Chemistry and Business Economics) and asked whether evaluation shapes them differently. I also did research stays at the University of Salford (Manchester) and at IFRIS-LISIS, Université Paris-Est Marne-la-Vallée.
