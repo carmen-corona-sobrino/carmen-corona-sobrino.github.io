@@ -8,9 +8,7 @@ profile:
   align: right
   image: prof_pic.jpg
   image_circular: false
-  more_info: >
-    <p>Institute for Public Policies and Governance (IPP-CSIC)</p>
-    <p>Madrid, Spain</p>
+  more_info:    
 
 selected_papers: false
 social: true
