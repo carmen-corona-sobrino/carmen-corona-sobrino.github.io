@@ -2,15 +2,15 @@
 layout: about
 title: about
 permalink: /
-subtitle: 
-contact_note: >
-  Feel free to reach out through any of the following channels.
+subtitle: Sociologist of science. Research evaluation, scientific careers and gender, and responsible research and innovation.
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false
-  more_info:
+  more_info: >
+    <p>Institute for Public Policies and Governance (IPP-CSIC)</p>
+    <p>Madrid, Spain</p>
 
 selected_papers: false
 social: true
@@ -26,8 +26,14 @@ latest_posts:
   limit: 3
 ---
 
-I am Carmen Corona-Sobrino, a graduate in Sociology and Audiovisual Communication from the University of Salamanca, and I hold a Master's degree in Human Rights and Sustainability from the University of Valencia. Since then, I have pursued a career in research, beginning at the Instituto de Biomecánica de Valencia (IBV), followed by a PhD at INGENIO (CSIC-UPV) funded through a competitive FPI fellowship awarded by the Spanish Government.
+Hi! I'm Carmen, a sociologist of science. I study how research is evaluated and how evaluation shapes the way scientific knowledge is produced. I also look at how scientific and academic careers develop, with a particular interest in gender inequalities. More recently, I have started to study how scientific knowledge is built through citizen science in biomedical research. I work mainly with qualitative methods, combined with bibliometric data, surveys and participatory approaches.
 
-After completing my PhD, I held two postdoctoral research positions (Generalitat Valenciana Fellowship and Margarita Salas Spanish Government Fellowship). I later joined the Department of Sociology and Social Anthropology at the University of Valencia as an Assistant Lecturer (Ayudante Doctora). My academic journey has included research stays at the Social Studies of Science and Technology group at Technische Universität Berlin (Germany), at the University of Salford (United Kingdom), and at the Institut Francilien Recherche Innovation Société (IFRIS-LISIS), Université Paris-Est Marne-la-Vallée (France). I am currently a Tenured Scientist (Científica Titular) at the Institute for Public Policies and Governance (IPP-CSIC). 
+I earned my [PhD](https://roderic.uv.es/handle/10550/77921) in Social Sciences at the University of Valencia in 2021, with a thesis on how the institutionalisation of the evaluation system has affected research practices and, in particular, the production of scientific knowledge. To explore it, I studied the working modes and epistemic practices of three disciplines (History, Chemistry and Business Economics) and asked whether evaluation shapes them differently. I also did research stays at the University of Salford (Manchester) and at IFRIS-LISIS, Université Paris-Est Marne-la-Vallée.
 
-My main research interests lie in the sociology of science, particularly in the evaluation of science and the study of inequalities in scientific careers, with a focus on gender. I also work on responsible research and innovation (RRI), with a particular interest in citizen science.
+My path into research started at the University of Salamanca, where I graduated in Sociology and Audiovisual Communication, followed by a Master's degree in Human Rights and Sustainability at the University of Valencia. I then worked at the [Instituto de Biomecánica de Valencia (IBV)](https://www.ibv.org/) on European projects about innovative product development tools and methodologies. After that I moved to [INGENIO (CSIC-UPV)](https://www.ingenio.upv.es/), an institute dedicated to science, technology and innovation studies, where I spent six years: first with a competitive FPI fellowship from the Spanish Government for my PhD, and later as a research technician on the MAGGIE project (Monitoring and Assessment Gender Gap in Events).
+
+After my PhD I held a Margarita Salas fellowship of the Spanish Government, linked to the [Social Studies of Science and Technology group at the Technische Universität Berlin](https://www.tu.berlin/en/sos), and then joined the [Department of Sociology and Social Anthropology at the University of Valencia](https://www.uv.es/uvweb/sociology-social-anthropology-department/en/department/presentation-1285860098997.html) as an Assistant Lecturer. Since January 2026 I have been a Tenured Scientist at the [Institute for Public Policies and Governance (IPP-CSIC)](https://ipp.csic.es/), part of the Spanish National Research Council (CSIC), in Madrid.
+
+I have taken part in national and European projects on science policy, indicator development, responsible research and innovation and social innovation. I have published in international peer-reviewed journals and academic handbooks, which you can find on my [Google Scholar profile](https://scholar.google.es/citations?hl=es&user=5mSdGwYAAAAJ). In addition, I have contributed to the reports [*Mujeres e Innovación 2026*](https://www.ciencia.gob.es/dam/jcr:7fa21e98-130d-4bb4-a844-abcc203cef80/Mujeres_e_Innovaci%C3%B3n_2026_Resumen_Ejecutivo.pdf) and [*Científicas en Cifras 2025*](https://www.ciencia.gob.es/Secc-Servicios/Igualdad/CientificasCifras.html), published by the Ministry of Science, Innovation and Universities.
+
+When I'm not working, you can find me doing outdoor activities, working in my vegetable garden or enjoying a book.
