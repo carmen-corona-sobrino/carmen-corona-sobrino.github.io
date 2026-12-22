@@ -2,9 +2,9 @@
 layout: cv
 permalink: /cv/
 title: CV
-nav: true
+nav: false
 nav_order: 5
-cv_format: jsonresume
+cv_format: rendercv
 toc:
   sidebar: left
 ---
