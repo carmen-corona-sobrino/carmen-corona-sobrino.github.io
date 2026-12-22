@@ -7,10 +7,11 @@ subtitle: Sociologist of science. Research evaluation, scientific careers and ge
 profile:
   align: left
   image: prof_pic.jpg
-  image_circular: true
+  image_circular: false
   more_info: >
     <p><strong>Follow</strong></p>
     <ul>
+      <li><a href="https://www.researchgate.net/profile/Carmen-Corona-Sobrino">ResearchGate</a></li>
       <li><a href="https://www.linkedin.com/in/carmencorona/">LinkedIn</a></li>
       <li><a href="https://scholar.google.es/citations?hl=es&amp;user=5mSdGwYAAAAJ">Google Scholar</a></li>
       <li><a href="https://orcid.org/0000-0001-5429-935X">ORCID</a></li>
@@ -32,6 +33,7 @@ latest_posts:
 
 <style>
 .profile { max-width: 200px !important; }
+.profile img { aspect-ratio: 3 / 4; object-fit: cover; border-radius: 50% !important; }
 .profile ul { list-style: none; padding-left: 0; }
 </style>
 
