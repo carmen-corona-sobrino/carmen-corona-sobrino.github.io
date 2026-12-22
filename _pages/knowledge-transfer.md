@@ -31,7 +31,3 @@
 <div class="kc"><div class="kc-role">Team Member</div><div class="kc-body"><div class="kc-title">Contrato de servicios y asesoramiento para el desarrollo de indicadores de innovación e investigación responsable en el marco de RIS3</div><div class="kc-meta">Service and consultancy contract. Funded by Generalitat Valenciana, Consellería de Innovación, Universidades, Ciencia y Sociedad Digital</div></div></div>
 <div class="kc"><div class="kc-role">Team Member</div><div class="kc-body"><div class="kc-title">Monitorización RRI de los Institutos Tecnológicos de la Comunidad Valenciana</div><div class="kc-meta">Service and consultancy contract. Funded by REDIT, Red de Institutos Tecnológicos de la Comunidad Valenciana, 2021</div></div></div>
 </div>
-
-## Press
-
-Participation as an expert source in media. Quoted in: [ElDiario.es](https://www.eldiario.es/sociedad/aneca-cambia-perfil-profesor-universitario-investigacion-pesara-pediran-conocimientos_1_10925096.html), 16 October 2023
