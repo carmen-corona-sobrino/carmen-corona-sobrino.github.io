@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Sociologist of science. Research evaluation, scientific careers and gender, and responsible research and innovation.
+subtitle: 
 
 profile:
   align: left
