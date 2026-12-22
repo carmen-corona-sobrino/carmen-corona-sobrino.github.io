@@ -24,3 +24,17 @@ a:visited {
 a:hover {
   color: #285A5C !important;
 }
+
+@media (max-width: 991px) {
+  header button,
+  .navbar-toggler {
+    color: #067D7F !important;
+    border-color: #067D7F !important;
+  }
+
+  header button span,
+  .navbar-toggler-icon,
+  .icon-bar {
+    background-color: #067D7F !important;
+  }
+}
