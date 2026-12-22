@@ -10,12 +10,12 @@ nav: false
 .tp-sec { margin: 0 0 2rem; }
 .tp-head { display: flex; align-items: center; gap: 14px; margin-bottom: 6px; }
 .tp-ic { width: 46px; height: 46px; border-radius: 50%; background: #D9ECEC; color: #067D7F; display: flex; align-items: center; justify-content: center; font-size: 20px; flex: none; }
-.tp-uni { font-size: 1.15rem; font-weight: 700; line-height: 1.3; color: #2b2b2b; }
+.tp-uni { font-size: 1.25rem; font-weight: 700; line-height: 1.3; color: #2b2b2b; }
 .tp-years { font-size: .85rem; color: #5a5a5a; }
 .tp-rows { padding-left: 60px; }
-.tp-row { padding: 10px 0; border-top: 1px solid #DCD2BF; }
-.tp-course { font-weight: 700; line-height: 1.35; color: #2b2b2b; }
-.tp-deg { font-size: .85rem; line-height: 1.4; color: #5a5a5a; margin-top: 2px; }
+.tp-row { padding: 8px 0; border-top: 1px solid #DCD2BF; }
+.tp-course { font-size: .95rem; font-weight: 500; line-height: 1.35; color: #3a3a3a; }
+.tp-deg { font-size: .82rem; line-height: 1.4; color: #6a6a6a; margin-top: 1px; }
 @media (max-width: 600px) { .tp-rows { padding-left: 0; } }
 </style>
 
