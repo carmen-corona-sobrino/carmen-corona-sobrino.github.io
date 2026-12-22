@@ -18,7 +18,6 @@ nav: false
 .pc-link a { font-weight: 700; }
 .pc-logo { text-align: center; }
 .pc-logo img { height: 120px; width: auto; max-width: 100%; object-fit: contain; mix-blend-mode: multiply; }
-.pc-photo img { display: block; width: 100%; height: 150px; object-fit: cover; }
 </style>
 
 ## Principal Investigator
@@ -34,7 +33,7 @@ nav: false
 <div class="pc"><div class="pc-years">2023–2024</div><div class="pc-body"><div class="pc-title">Culturas posnormales de la ciencia y la tecnología. Cultura científica comunitaria</div><div class="pc-funder">Funded by Universitat de València, Programa d'Accions Especials</div></div></div>
 <div class="pc"><div class="pc-years">2024–2028</div><div class="pc-body"><div class="pc-title">Citizen science in practice: prevalence, modes and antecedents of public engagement in health research (CITI-SCIENCE)</div><div class="pc-funder">Funded by Ministerio de Ciencia, Innovación y Universidades</div><div class="pc-link"><a href="https://pages.uv.es/citiscience/">Project website</a></div></div></div>
 <div class="pc"><div class="pc-years">2019–2021</div><div class="pc-body"><div class="pc-logo"><img src="/assets/img/maggie-logo.png" alt="MAGGIE project logo"></div><div class="pc-title">MAGGIE. Monitoring and Assessment Gender Gap in Events</div><div class="pc-funder">Funded by Open Society Initiative for Europe (OSIFE)</div></div></div>
-<div class="pc"><div class="pc-years">2016–2020</div><div class="pc-photo"><img src="/assets/img/proyecto-indicadores-rri.jpg" alt="Project image: indicators for a responsible research and innovation policy in Spain"></div><div class="pc-body"><div class="pc-title">Propuesta de indicadores para impulsar el diseño de una política orientada al desarrollo de investigación e innovación responsable en España</div><div class="pc-funder">Funded by Ministerio de Economía, Industria y Competitividad (CSO2016-76828-R)</div></div></div>
+<div class="pc"><div class="pc-years">2016–2020</div><div class="pc-body"><div class="pc-logo"><img src="/assets/img/proyecto-indicadores-rri.png" alt="Project logo: indicators for a responsible research and innovation policy in Spain"></div><div class="pc-title">Propuesta de indicadores para impulsar el diseño de una política orientada al desarrollo de investigación e innovación responsable en España</div><div class="pc-funder">Funded by Ministerio de Economía, Industria y Competitividad (CSO2016-76828-R)</div></div></div>
 <div class="pc"><div class="pc-years">2016–2020</div><div class="pc-body"><div class="pc-title">Aprendiendo de la crisis: respuestas organizativas en el sector de I+D</div><div class="pc-funder">Funded by Agencia Estatal de Investigación (CSO2016-79045-C2-2-R)</div></div></div>
 <div class="pc"><div class="pc-years">2014–2017</div><div class="pc-body"><div class="pc-title">Prest-Ence España: La Universidad española del prestigio a la excelencia. Una comparación internacional</div><div class="pc-funder">Funded by Ministerio de Economía y Competitividad, Proyectos de Excelencia</div></div></div>
 <div class="pc"><div class="pc-years">2012–2016</div><div class="pc-body"><div class="pc-title">Intelligent Motion Analysis</div><div class="pc-funder">Funded by European Commission, Seventh Framework Programme (FP7-SME-2012)</div></div></div>
