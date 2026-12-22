@@ -6,7 +6,7 @@ nav_order: 1
 dropdown: true
 children:
   - title: Publications
-    permalink: /Publications/
+    permalink: /publications/
   - title: Research Projects
-    permalink: /Projects/
+    permalink: /projects/
 ---
