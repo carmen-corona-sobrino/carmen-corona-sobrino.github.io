@@ -1,3 +1,10 @@
+---
+layout: page
+title: Knowledge Transfer
+permalink: /knowledge-transfer/
+nav: false
+---
+
 <style>
 .rc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 20px; margin: 1rem 0 2.5rem; }
 .kc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; margin: 1rem 0 2.5rem; }
