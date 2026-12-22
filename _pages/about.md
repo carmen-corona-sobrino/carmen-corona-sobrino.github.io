@@ -3,19 +3,6 @@ layout: about
 title: about
 permalink: /
 
-profile:
-  align: left
-  image: prof_pic.jpg
-  image_circular: false
-  more_info: >
-    <p><strong>Follow</strong></p>
-    <ul>
-      <li><a href="https://www.researchgate.net/profile/Carmen-Corona-Sobrino">ResearchGate</a></li>
-      <li><a href="https://www.linkedin.com/in/carmencorona/">LinkedIn</a></li>
-      <li><a href="https://scholar.google.es/citations?hl=es&amp;user=5mSdGwYAAAAJ">Google Scholar</a></li>
-      <li><a href="https://orcid.org/0000-0001-5429-935X">ORCID</a></li>
-    </ul>
-
 selected_papers: false
 social: true
 
@@ -31,10 +18,29 @@ latest_posts:
 ---
 
 <style>
-.profile { max-width: 200px !important; }
-.profile img { aspect-ratio: 3 / 4; object-fit: cover; border-radius: 50% !important; }
-.profile ul { list-style: none; padding-left: 0; }
+.cc-layout { display: grid; grid-template-columns: 220px 1fr; gap: 2.5rem; align-items: start; }
+.cc-side img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 50%; }
+.cc-side ul { list-style: none; padding-left: 0; }
+@media (max-width: 768px) {
+  .cc-layout { grid-template-columns: 1fr; }
+  .cc-side { max-width: 220px; }
+}
 </style>
+
+<div class="cc-layout" markdown="1">
+
+<div class="cc-side">
+<img src="/assets/img/prof_pic.jpg" alt="Carmen Corona Sobrino">
+<p><strong>Follow</strong></p>
+<ul>
+<li><a href="https://www.researchgate.net/profile/Carmen-Corona-Sobrino">ResearchGate</a></li>
+<li><a href="https://www.linkedin.com/in/carmencorona/">LinkedIn</a></li>
+<li><a href="https://scholar.google.es/citations?hl=es&amp;user=5mSdGwYAAAAJ">Google Scholar</a></li>
+<li><a href="https://orcid.org/0000-0001-5429-935X">ORCID</a></li>
+</ul>
+</div>
+
+<div class="cc-main" markdown="1">
 
 Hi! I'm Carmen, a sociologist of science. I study how research is evaluated and how evaluation shapes the way scientific knowledge is produced. I also look at how scientific and academic careers develop, with a particular interest in gender inequalities. More recently, I have started to study how scientific knowledge is built through citizen science in biomedical research. I work mainly with qualitative methods, combined with bibliometric data, surveys and participatory approaches.
 
@@ -47,3 +53,7 @@ After my PhD I held a Margarita Salas fellowship of the Spanish Government, link
 I have taken part in national and European projects on science policy, indicator development, responsible research and innovation and social innovation. I have published in international peer-reviewed journals and academic handbooks, which you can find on my [Google Scholar profile](https://scholar.google.es/citations?hl=es&user=5mSdGwYAAAAJ). In addition, I have contributed to the reports [*Mujeres e Innovación 2026*](https://www.ciencia.gob.es/dam/jcr:7fa21e98-130d-4bb4-a844-abcc203cef80/Mujeres_e_Innovaci%C3%B3n_2026_Resumen_Ejecutivo.pdf) and [*Científicas en Cifras 2025*](https://www.ciencia.gob.es/Secc-Servicios/Igualdad/CientificasCifras.html), published by the Ministry of Science, Innovation and Universities.
 
 When I'm not working, you can find me doing outdoor activities, working in my vegetable garden or enjoying a book.
+
+</div>
+
+</div>
