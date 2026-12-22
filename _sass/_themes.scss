@@ -25,16 +25,23 @@ a:hover {
   color: #285A5C !important;
 }
 
-@media (max-width: 991px) {
-  header button,
-  .navbar-toggler {
-    color: #067D7F !important;
-    border-color: #067D7F !important;
+@media (max-width: 575.98px) {
+  #navbar .navbar-toggler {
+    display: block !important;
+    margin-left: auto !important;
+    padding: 8px 10px !important;
+    min-width: 44px;
+    border: 1px solid #067D7F !important;
+    border-radius: 6px !important;
+    background: transparent !important;
   }
 
-  header button span,
-  .navbar-toggler-icon,
-  .icon-bar {
+  #navbar .navbar-toggler .icon-bar {
+    display: block !important;
+    width: 22px !important;
+    height: 2px !important;
+    margin: 4px 0 !important;
+    border-radius: 1px;
     background-color: #067D7F !important;
   }
 }
