@@ -5,9 +5,9 @@ permalink: /publications/
 nav: false
 ---
 
-My research has developed around three main areas: research evaluation, scientific and academic careers, and responsible research and innovation. A gender perspective is present throughout, and is especially central to my work on careers and inequalities in science. My professional experience in universities, and particularly my work as a lecturer, has also led me to publish on topics related to university education.
+My research has developed around three main areas: research evaluation, scientific and academic careers, and responsible research and innovation. A gender perspective is present throughout, and is especially central to my work on careers and inequalities in science. My professional experience in universities has also led me to publish on topics related to higher education.
 
-This work combines quantitative and qualitative approaches. Taken together, it forms a coherent line of research in the social sciences, developed within the sociology of science and scientific knowledge and within science policy studies.
+A complete and up-to-date list of my publications is available on my **[Google Scholar profile](https://scholar.google.es/citations?hl=es&user=5mSdGwYAAAAJ)**.
 
 ## Research Evaluation
 
