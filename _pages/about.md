@@ -54,8 +54,6 @@ I have taken part in national and European projects on science policy, indicator
 
 When I'm not working, you can find me doing outdoor activities, working in my vegetable garden or enjoying a book.
 
-If you are interested in collaborating on any of these topics, feel free to get in touch! 
-
 </div>
 
 </div>
